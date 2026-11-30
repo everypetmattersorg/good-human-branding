@@ -37,12 +37,16 @@ async function fetchOrganizer(org, token) {
   const out = [];
   let continuation = null;
   for (let page = 0; page < 5; page++) {
-    const q = new URLSearchParams({ status: "live", order_by: "start_asc", expand: "venue,ticket_availability", page_size: "50" });
+    const q = new URLSearchParams({ status: "live", order_by: "start_asc", expand: "venue,ticket_availability" });
     if (continuation) q.set("continuation", continuation);
     const res = await fetch(`https://www.eventbriteapi.com/v3/organizers/${org.id}/events/?${q}`, {
       headers: { Authorization: `Bearer ${token}` },
     });
-    if (!res.ok) throw new Error(`${org.name}: Eventbrite ${res.status}`);
+    if (!res.ok) {
+      let why = "";
+      try { const j = await res.json(); why = [j.error, j.error_description].filter(Boolean).join(" - "); } catch { /* ignore */ }
+      throw new Error(`${org.name}: Eventbrite ${res.status} ${why}`.trim());
+    }
     const data = await res.json();
     for (const ev of data.events || []) out.push(normalize(ev, org));
     if (!data.pagination?.has_more_items || !data.pagination?.continuation) break;
