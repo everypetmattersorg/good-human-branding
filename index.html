@@ -8,6 +8,7 @@
 <meta property="og:title" content="Erin Maxson · Good Human Branding">
 <meta property="og:description" content="I build community spaces and systems that connect people and resources to make the world a little better every day.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://about-erin.com/">
 <meta name="theme-color" content="#5A3B26">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,7 +41,7 @@ a{color:#A3461F}a:hover{color:#7A3215}
 <a href="#spaces" style="color: #F3EAD8; text-decoration: none; padding: 10px 0">PORTFOLIO</a>
 <a href="#thread" style="color: #F3EAD8; text-decoration: none; padding: 10px 0">ABOUT</a>
 <a href="#work" style="color: #F3EAD8; text-decoration: none; padding: 10px 0">PRAISE</a>
-<a href="#writing" style="color: #F3EAD8; text-decoration: none; padding: 10px 0">EVENTS</a>
+<a href="/events" style="color: #F3EAD8; text-decoration: none; padding: 10px 0">EVENTS</a>
 <a href="/contact" style="display: inline-flex; align-items: center; gap: 8px; background: #E9A23B; color: #22201B; text-decoration: none; padding: 10px 18px; border-radius: 6px; font-weight: 600">TRAILHEAD · SAY HI</a>
 </nav>
 </div>
@@ -441,14 +442,14 @@ a{color:#A3461F}a:hover{color:#7A3215}
 </div>
 </div>
 
-<div style="flex: 1 1 320px; background: #5A3B26; color: #F3EAD8; border: 4px solid #3E2818; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; box-shadow: inset 0 0 0 2px #8A6447">
+<div id="ranger-programs" style="flex: 1 1 320px; background: #5A3B26; color: #F3EAD8; border: 4px solid #3E2818; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px; box-shadow: inset 0 0 0 2px #8A6447">
 <p style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 0.85rem; letter-spacing: 0.22em; color: #E7DBC3">RANGER PROGRAMS</p>
 <p style="margin: 0; font-family: 'Zilla Slab', Georgia, serif; font-weight: 700; font-size: 1.9rem; line-height: 1.1; color: #E9A23B">good human events</p>
-<div style="border-top: 1px dashed #8A6447; padding-top: 14px; display: flex; flex-direction: column; gap: 2px">
+<div data-event-slot style="border-top: 1px dashed #8A6447; padding-top: 14px; display: flex; flex-direction: column; gap: 2px">
 <h3 style="margin: 0; font-family: 'Zilla Slab', Georgia, serif; font-size: 1.2rem; font-weight: 600">Coming soon!</h3>
 <p style="margin: 0; font-family: 'Oswald', sans-serif; letter-spacing: 0.1em; color: #E7DBC3; font-size: 0.9rem">NEW EVENT · DATE TO BE ANNOUNCED</p>
 </div>
-<div style="border-top: 1px dashed #8A6447; padding-top: 14px; display: flex; flex-direction: column; gap: 2px">
+<div data-event-slot style="border-top: 1px dashed #8A6447; padding-top: 14px; display: flex; flex-direction: column; gap: 2px">
 <h3 style="margin: 0; font-family: 'Zilla Slab', Georgia, serif; font-size: 1.2rem; font-weight: 600">Coming soon!</h3>
 <p style="margin: 0; font-family: 'Oswald', sans-serif; letter-spacing: 0.1em; color: #E7DBC3; font-size: 0.9rem">NEW EVENT · DATE TO BE ANNOUNCED</p>
 </div>
@@ -456,7 +457,7 @@ a{color:#A3461F}a:hover{color:#7A3215}
 <h3 style="margin: 0; font-family: 'Zilla Slab', Georgia, serif; font-size: 1.2rem; font-weight: 600">Good humans build better brands</h3>
 <p style="margin: 0; font-family: 'Oswald', sans-serif; letter-spacing: 0.1em; color: #E7DBC3; font-size: 0.9rem">AVAILABLE FOR EVENTS, TEAMS &amp; PODCASTS</p>
 </div>
-<a href="/contact" style="color: #E9A23B; font-weight: 600; padding-top: 8px">book me to speak →</a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 22px; padding-top: 8px"><a href="/events" style="color: #E9A23B; font-weight: 600">see all events →</a><a href="/contact" style="color: #E7DBC3; font-weight: 600">book me to speak →</a></div>
 </div>
 
 </div>
@@ -485,6 +486,6 @@ a{color:#A3461F}a:hover{color:#7A3215}
 </footer>
 
 </div>
-
+<script src="/events.js" defer></script>
 </body>
 </html>

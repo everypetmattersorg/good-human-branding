@@ -34,3 +34,11 @@ To set it up from scratch:
 ## Editing
 
 The design lives in Claude Design ("Good Human Branding Website", artboard "Home page · national park"). Changes made there get re-exported into `index.html`.
+
+## Events page (Eventbrite)
+
+`/events` lists upcoming events from The Little Wild Library and Every Pet Matters.
+`api/events.js` (a Vercel function) calls the Eventbrite API with the `EVENTBRITE_TOKEN`
+environment variable and returns a cleaned-up list, cached ~15 minutes. `events.js` draws the
+cards on `/events` and fills the two "Coming soon!" slots on the home page Ranger Programs board.
+With no events (or no token) the designed "nothing on the board" message shows instead.
